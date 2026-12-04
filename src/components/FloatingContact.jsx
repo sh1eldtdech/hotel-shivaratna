@@ -2,8 +2,7 @@ import React from 'react';
 import { Phone } from 'lucide-react';
 
 const FloatingContact = () => {
-  // Replace with the actual phone number for the call link
-  const phoneNumber = "+919733092426"; 
+  const phoneNumber = "+918145844077";
 
   return (
     <div className="fixed bottom-40 sm:bottom-40 right-4 sm:right-6 z-50">

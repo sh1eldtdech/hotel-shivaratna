@@ -183,7 +183,8 @@ const ContactForm = ({ bookingInquiry, setBookingInquiry }) => {
                 <div>
                   <h4 className="font-serif text-sm font-semibold tracking-wider text-gold">Reservations</h4>
                   <p className="text-neutral-700 text-sm font-sans font-light mt-1">
-                    <a href="tel:+919733092426" className="hover:text-gold transition-colors">+91 97330 92426</a>
+                    <a href="tel:+918145844077" className="hover:text-gold transition-colors block">+91 81458 44077</a>
+                    <a href="tel:+919932868788" className="hover:text-gold transition-colors block">+91 99328 68788</a>
                   </p>
                 </div>
               </div>
@@ -196,7 +197,7 @@ const ContactForm = ({ bookingInquiry, setBookingInquiry }) => {
                 <div>
                   <h4 className="font-serif text-sm font-semibold tracking-wider text-gold">WhatsApp</h4>
                   <p className="text-neutral-700 text-sm font-sans font-light mt-1">
-                    <a href="https://wa.me/919733092426" target="_blank" rel="noreferrer" className="hover:text-gold transition-colors inline-flex items-center gap-1.5">
+                    <a href="https://wa.me/918967080359" target="_blank" rel="noreferrer" className="hover:text-gold transition-colors inline-flex items-center gap-1.5">
                       Chat with us on WhatsApp
                       <span className="text-emerald-500 text-xs">●</span>
                     </a>
@@ -212,7 +213,7 @@ const ContactForm = ({ bookingInquiry, setBookingInquiry }) => {
                 <div>
                   <h4 className="font-serif text-sm font-semibold tracking-wider text-gold">Email</h4>
                   <p className="text-neutral-700 text-sm font-sans font-light mt-1">
-                    <a href="mailto:hotelshivaratna@gmail.com" className="hover:text-gold transition-colors">hotelshivaratna@gmail.com</a>
+                    <a href="mailto:hshivaratna@gmail.com" className="hover:text-gold transition-colors">hshivaratna@gmail.com</a>
                   </p>
                 </div>
               </div>
@@ -428,7 +429,7 @@ const ContactForm = ({ bookingInquiry, setBookingInquiry }) => {
 
             {/* WhatsApp Direct CTA */}
             <a
-              href="https://wa.me/919733092426?text=Hi%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Hotel%20Shivaratna."
+              href="https://wa.me/918967080359?text=Hi%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Hotel%20Shivaratna."
               target="_blank"
               rel="noreferrer"
               className="mt-5 w-full bg-emerald-600 hover:bg-emerald-700 text-white font-sans font-semibold text-xs uppercase tracking-widest py-4 px-6 flex items-center justify-center transition-all duration-300 rounded-sm"
